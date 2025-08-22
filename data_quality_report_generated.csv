@@ -1,0 +1,2 @@
+Check,Column,Issue Found,Resolution
+Data Type Validation,customer_id,"Expected int64, found object",Convert to correct data type

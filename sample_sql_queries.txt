@@ -1,0 +1,14 @@
+
+-- Retrieve all churned customers
+SELECT * FROM transformed_customer_data WHERE churn_label = 1;
+
+-- Get average activity frequency by subscription status
+SELECT subscription_status, AVG(activity_frequency) AS avg_activity
+FROM transformed_customer_data
+GROUP BY subscription_status;
+
+-- Fetch top 10 customers by scaled total spend
+SELECT customer_id, total_spent_scaled
+FROM transformed_customer_data
+ORDER BY total_spent_scaled DESC
+LIMIT 10;
